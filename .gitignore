@@ -2,3 +2,7 @@
 *.py
 main.dev.js
 styles.css
+archive/
+firebase-config.js
+firebase.json
+firestore.rules

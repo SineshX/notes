@@ -1,33 +1,75 @@
 <!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="_0xst.css" />
-    <link rel="icon" href="./favicon.svg" />
-    <title>Online Notepad</title>
-</head>
-
-<body>
-    <main>
-        <div class="_0x6f">
-            <h1>Online Notepad</h1> <input type="text" id="_0x1a" placeholder="Enter title" /> <input type="password"
-                id="_0x2b" placeholder="Password (Optional)" /> <button id="_0x3c">Access Note</button>
-            <div class="_0x7a"> <textarea id="_0x4d" placeholder="Enter your note"></textarea> <button id="_0x5e">Save
-                    Note</button> </div>
-            <div class="_0x8b"></div>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="stylesheet" href="_0xst.css" />
+        <link rel="icon" href="./favicon.svg" />
+        <title>Online Notepad</title>
+    </head>
+    <body>
+        <main>
+            <div class="_0x16cb">
+                <div class="_0x7b65">
+                    <h1>Online Notepad</h1>
+                    <p class="_0xe453">Enter a passphrase to open your encrypted notebook</p>
+                </div>
+                <div class="_0xc45e">
+                    <span class="_0x1bbb">Online Notepad</span>
+                    <div class="_0x28c2">
+                        <input type="text" id="_0x17a0" placeholder="Passphrase" autocomplete="off" />
+                        <div id="_0x1822" class="_0xec98"></div>
+                    </div>
+                    <button id="_0xb3b1">Open<span class="_0x915e"> Notebook</span></button>
+                    <div class="_0x21ce">
+                        <button id="_0x7c03" class="_0xc38a _0x5b0d" aria-label="Toggle sections">&#9776;</button>
+                        <button id="_0x1667" aria-label="Close notebook">&times;</button>
+                    </div>
+                </div>
+                <div id="_0xcc89" class="_0x486e"></div>
+                <div class="_0x4b8f">
+                    <div id="_0xa72a" class="_0x70e7"></div>
+                    <aside class="_0x37cd">
+                        <div class="_0x242c">
+                            <span>Sections</span>
+                            <button id="_0x2c80" class="_0xc38a" title="New section" aria-label="New section">+</button>
+                        </div>
+                        <div id="_0x2641" class="_0xfc1b"></div>
+                    </aside>
+                    <div class="_0x5722">
+                        <div id="_0xcd9c" class="_0xd374">
+                            <span id="_0x33b8"></span>
+                        </div>
+                        <div class="_0x4139">
+                            <textarea
+                                id="_0xbd3c"
+                                placeholder="Create a section and page to start writing"
+                                disabled
+                            ></textarea>
+                            <div id="_0x2a3d" class="_0xa6da" aria-hidden="true"></div>
+                        </div>
+                        <button id="_0x9b9d">Save Note</button>
+                    </div>
+                </div>
+            </div>
+        </main>
+        <div id="_0xcdd6" class="_0xd241">
+            <div class="_0xdf36">
+                <p id="_0x4924"></p>
+                <div class="_0x5737">
+                    <button id="_0x5668" class="_0xee8a">Cancel</button>
+                    <button id="_0x4eb1" class="_0x11a9">Delete</button>
+                </div>
+            </div>
         </div>
-    </main>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/crypto-js.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/8.2.0/firebase-app.js"></script>
-    <script src="https://www.gstatic.com/firebasejs/8.1.2/firebase-firestore.js"></script>
-    <script src="_0xutil.js"></script>
-    <script src="_0xcore.js"></script>
-    <script src="_0xlib.js"></script>
-    <script src="_0xsys.js"></script>
-    <script src="_0xfb.js"></script>
-    <script src="main.js"></script>
-</body>
-
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/crypto-js.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/8.2.0/firebase-app.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/8.1.2/firebase-firestore.js"></script>
+        <script src="_0xutil.js"></script>
+        <script src="_0xcore.js"></script>
+        <script src="_0xlib.js"></script>
+        <script src="_0xsys.js"></script>
+        <script src="_0xfb.js"></script>
+        <script src="main.js"></script>
+    </body>
 </html>
