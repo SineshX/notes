@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="./favicon.svg" />
+  <title>Notes</title>
+</head>
+<body>
+  <header>
+    <div class="topbar">
+      <button id="home-btn" title="Home">Notes</button>
+      <div class="open-row">
+        <input type="text" id="open-title" placeholder="Title" autocomplete="off" />
+        <input type="password" id="open-password" placeholder="Password (optional)" autocomplete="off" />
+      </div>
+      <div class="header-actions">
+        <button id="open-note" title="Open or create note">Open Note</button>
+        <button id="delete-all" class="danger" title="Delete all notes">Delete All</button>
+        <button id="save-note" class="hidden">Save</button>
+        <button id="clear-note" class="hidden">Clear</button>
+        <button id="back-btn" class="hidden" title="Go back">← Back</button>
+      </div>
+    </div>
+  </header>
+  <main>
+    <div id="list-view">
+      <ul id="notes-list"></ul>
+    </div>
+    <div id="edit-view" class="hidden">
+      <textarea id="note-content" placeholder="Write or paste your note…"></textarea>
+      <p id="status"></p>
+    </div>
+  </main>
+  <script src="main.js"></script>
+</body>
+</html>
